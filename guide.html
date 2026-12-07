@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+  <div id="room-code-display"></div>
+  <canvas id="qr-canvas"></canvas>
+  <button id="btn-start-tour">Turu Başlat / Start Tour</button>
+  <div id="map"></div>
+
+  <!-- Leaflet önce, sonra modüller -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/qr.js"></script>
+  <script type="module" src="js/geo.js"></script>
+  <script type="module" src="js/map.js"></script>
+  <script type="module" src="js/signaling.js"></script>
+  <script type="module" src="js/webrtc.js"></script>
+  <script type="module" src="js/reconnect.js"></script>
+</body>
+</html>
